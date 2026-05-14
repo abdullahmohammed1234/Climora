@@ -1,0 +1,6 @@
+{
+  "name": "Climora",
+  "description": "An advanced AI-powered climate intelligence platform featuring hyper-local microclimate modeling, satellite imagery analysis, and vulnerability heatmaps for proactive disaster response.",
+  "requestFramePermissions": ["geolocation", "camera"],
+  "majorCapabilities": []
+}
